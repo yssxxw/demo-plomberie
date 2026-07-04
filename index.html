@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plomberie Dubois — Plombier-chauffagiste à Troyes | Dépannage 7j/7</title>
+<meta name="description" content="Plombier-chauffagiste à Troyes et dans l'Aube. Dépannage urgent 7j/7, chauffe-eau, salle de bain, chauffage. Devis gratuit sous 24h. Garantie décennale.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0F2A3D;
+  --navy:#153A52;
+  --navy-soft:#1E4A66;
+  --copper:#B4642D;
+  --copper-hi:#D08A4C;
+  --copper-lo:#8F4A1E;
+  --paper:#F6F4EF;
+  --mist:#E4EAEE;
+  --white:#FFFFFF;
+  --line:rgba(15,42,61,.12);
+  --radius:14px;
+  --font-display:"Bricolage Grotesque",sans-serif;
+  --font-body:"Inter",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:16px}
+img{max-width:100%}
+a{color:inherit}
+.container{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* ---------- signature copper rule ---------- */
+.pipe{height:3px;border:none;background:linear-gradient(90deg,var(--copper-lo),var(--copper-hi) 40%,var(--copper-lo) 90%);border-radius:2px;width:72px;margin-bottom:20px}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(246,244,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{font-family:var(--font-display);font-weight:800;font-size:1.25rem;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand-mark{width:34px;height:34px;border-radius:9px;background:var(--navy);display:grid;place-items:center;color:var(--copper-hi);font-size:1.05rem;font-weight:800}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{text-decoration:none;font-size:.92rem;font-weight:500;opacity:.8;transition:opacity .2s}
+.nav-links a:hover{opacity:1}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:10px 18px;border-radius:999px;transition:background .2s}
+.nav-cta:hover{background:var(--navy-soft)}
+.burger{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:5px 0;border-radius:2px}
+
+/* ---------- hero ---------- */
+.hero{padding:72px 0 64px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);background:var(--mist);padding:7px 14px;border-radius:999px;margin-bottom:22px}
+.dot{width:8px;height:8px;border-radius:50%;background:#2E9E5B;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(46,158,91,.5)}70%{box-shadow:0 0 0 8px rgba(46,158,91,0)}100%{box-shadow:0 0 0 0 rgba(46,158,91,0)}}
+h1{font-family:var(--font-display);font-weight:800;font-size:clamp(2.3rem,4.6vw,3.6rem);line-height:1.05;letter-spacing:-.02em;margin-bottom:20px}
+h1 em{font-style:normal;color:var(--copper)}
+.hero p.lead{font-size:1.08rem;color:rgba(15,42,61,.75);max-width:480px;margin-bottom:30px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;padding:15px 26px;border-radius:12px;font-size:1rem;transition:transform .15s,box-shadow .2s,background .2s;border:none;cursor:pointer;font-family:var(--font-body)}
+.btn-copper{background:linear-gradient(135deg,var(--copper-hi),var(--copper-lo));color:#fff;box-shadow:0 8px 22px rgba(180,100,45,.32)}
+.btn-copper:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(180,100,45,.4)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--navy);background:#fff}
+.trust-chips{display:flex;gap:18px;flex-wrap:wrap;font-size:.88rem;font-weight:500;color:rgba(15,42,61,.75)}
+.trust-chips span{display:inline-flex;align-items:center;gap:7px}
+.trust-chips svg{flex:none}
+
+/* hero phone card — the signature */
+.phone-card{background:var(--navy);border-radius:22px;padding:38px 34px;color:#fff;position:relative;overflow:hidden;box-shadow:0 24px 60px rgba(15,42,61,.28)}
+.phone-card::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:26px solid rgba(208,138,76,.16)}
+.phone-card::before{content:"";position:absolute;right:24px;bottom:-90px;width:180px;height:180px;border-radius:50%;border:20px solid rgba(208,138,76,.1)}
+.phone-card .label{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:10px;font-weight:600}
+.phone-card a.number{font-family:var(--font-display);font-weight:800;font-size:clamp(1.9rem,3.4vw,2.5rem);letter-spacing:-.01em;text-decoration:none;background:linear-gradient(100deg,#FBDDB6,#EFAF72 55%,#FBDDB6);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block;position:relative;z-index:1}
+.phone-card a.number:hover{filter:brightness(1.12)}
+.phone-card .sub{margin-top:14px;font-size:.92rem;color:rgba(255,255,255,.75);position:relative;z-index:1}
+.phone-card .hours{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);display:flex;justify-content:space-between;font-size:.88rem;color:rgba(255,255,255,.85);position:relative;z-index:1}
+.phone-card .hours strong{display:block;font-size:1rem;color:#fff}
+
+/* ---------- urgence band ---------- */
+.urgence{background:linear-gradient(120deg,var(--copper-lo),var(--copper) 55%,var(--copper-hi));color:#fff;padding:16px 0}
+.urgence .container{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;text-align:center}
+.urgence strong{font-family:var(--font-display);font-weight:700}
+.urgence a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- sections ---------- */
+section{padding:84px 0}
+.section-head{max-width:560px;margin-bottom:46px}
+h2{font-family:var(--font-display);font-weight:800;font-size:clamp(1.7rem,3vw,2.3rem);letter-spacing:-.015em;line-height:1.15;margin-bottom:12px}
+.section-head p{color:rgba(15,42,61,.7)}
+
+/* services */
+.services{background:#fff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;transition:transform .18s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(15,42,61,.1);border-color:rgba(180,100,45,.35)}
+.card .icon{width:46px;height:46px;border-radius:12px;background:var(--navy);display:grid;place-items:center;margin-bottom:18px}
+.card h3{font-family:var(--font-display);font-weight:700;font-size:1.08rem;margin-bottom:8px}
+.card p{font-size:.92rem;color:rgba(15,42,61,.7)}
+.card .tag{display:inline-block;margin-top:14px;font-size:.78rem;font-weight:600;color:var(--copper);letter-spacing:.02em}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;position:relative}
+.step::before{counter-increment:step;content:counter(step,decimal-leading-zero);font-family:var(--font-display);font-weight:800;font-size:2.4rem;color:transparent;-webkit-text-stroke:1.4px var(--copper);display:block;margin-bottom:14px;line-height:1}
+.step h3{font-family:var(--font-display);font-weight:700;font-size:1.05rem;margin-bottom:8px}
+.step p{font-size:.92rem;color:rgba(15,42,61,.7)}
+
+/* zone */
+.zone{background:var(--navy);color:#fff}
+.zone h2,.zone .section-head p{color:#fff}
+.zone .section-head p{opacity:.75}
+.zone-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.communes{display:flex;flex-wrap:wrap;gap:10px}
+.communes span{border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 16px;font-size:.9rem;transition:background .2s,border-color .2s}
+.communes span:hover{background:rgba(208,138,76,.15);border-color:var(--copper-hi)}
+.zone-note{margin-top:26px;font-size:.92rem;color:rgba(255,255,255,.7)}
+.radius-visual{aspect-ratio:1;max-width:340px;margin:0 auto;border-radius:50%;border:1px dashed rgba(255,255,255,.3);display:grid;place-items:center;position:relative}
+.radius-visual .r2{width:66%;height:66%;border-radius:50%;border:1px dashed rgba(255,255,255,.4);display:grid;place-items:center}
+.radius-visual .center{width:118px;height:118px;border-radius:50%;background:linear-gradient(135deg,var(--copper-hi),var(--copper-lo));display:grid;place-items:center;text-align:center;font-family:var(--font-display);font-weight:700;font-size:.95rem;line-height:1.25;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.radius-visual .km{position:absolute;bottom:8%;right:12%;font-size:.8rem;color:rgba(255,255,255,.7)}
+
+/* galerie réalisations */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery-grid figure{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;margin:0;background:var(--mist)}
+.gallery-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.gallery-grid figure:hover img{transform:scale(1.05)}
+.gallery-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;background:linear-gradient(transparent,rgba(15,42,61,.85));color:#fff;font-size:.86rem;font-weight:600}
+.gallery-grid figcaption small{display:block;font-weight:400;color:rgba(255,255,255,.75);font-size:.78rem}
+
+/* avis */
+.reviews .cards{grid-template-columns:repeat(3,1fr)}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;display:flex;flex-direction:column;gap:14px}
+.stars{color:#E8A33D;letter-spacing:2px;font-size:1rem}
+.review p{font-size:.94rem;color:rgba(15,42,61,.8)}
+.review .who{display:flex;align-items:center;gap:12px;margin-top:auto}
+.review .avatar{width:38px;height:38px;border-radius:50%;background:var(--mist);display:grid;place-items:center;font-weight:700;font-size:.9rem;color:var(--navy)}
+.review .who strong{display:block;font-size:.9rem}
+.review .who small{color:rgba(15,42,61,.55);font-size:.78rem}
+.gbadge{display:inline-flex;align-items:center;gap:10px;margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 20px;font-size:.9rem;font-weight:600}
+.gbadge b{color:var(--copper)}
+
+/* contact */
+.contact{background:#fff}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:start}
+.contact-info h2{margin-bottom:16px}
+.contact-info p{color:rgba(15,42,61,.72);margin-bottom:26px;max-width:400px}
+.info-lines{display:flex;flex-direction:column;gap:16px;font-size:.95rem}
+.info-lines a{font-weight:600;text-decoration:none;color:var(--navy)}
+.info-lines a:hover{color:var(--copper)}
+.info-lines div{display:flex;gap:12px;align-items:flex-start}
+form{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:32px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:.85rem;font-weight:600;margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:10px;font-family:var(--font-body);font-size:.95rem;background:#fff;color:var(--ink);transition:border-color .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--copper);outline-offset:1px;border-color:transparent}
+.field textarea{resize:vertical;min-height:110px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .btn{width:100%;justify-content:center}
+form .note{font-size:.8rem;color:rgba(15,42,61,.55);text-align:center;margin-top:12px}
+
+/* footer */
+footer{background:var(--ink);color:rgba(255,255,255,.7);padding:44px 0 30px;font-size:.88rem}
+.foot-grid{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;margin-bottom:30px}
+footer .brand{color:#fff;margin-bottom:8px}
+footer .brand-mark{background:linear-gradient(135deg,var(--copper-hi),var(--copper-lo));color:#fff}
+footer a{color:rgba(255,255,255,.7);text-decoration:none}
+footer a:hover{color:#fff}
+.foot-legal{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.8rem;color:rgba(255,255,255,.45)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .dot{animation:none}
+  .btn,.card{transition:none}
+}
+
+/* responsive */
+@media (max-width:900px){
+  .hero-grid,.zone-grid,.contact-grid{grid-template-columns:1fr}
+  .cards,.steps,.reviews .cards{grid-template-columns:1fr 1fr}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+  .radius-visual{margin-top:10px}
+}
+@media (max-width:640px){
+  .nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:var(--paper);flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 0}
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:14px 24px}
+  .burger{display:block}
+  .nav-cta span{display:none}
+  .nav-cta{padding:10px 13px}
+  .cards,.steps,.reviews .cards{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  section{padding:60px 0}
+  .hero{padding:48px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#" class="brand"><span class="brand-mark">D</span>Plomberie Dubois</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#zone">Zone d'intervention</a></li>
+      <li><a href="#avis">Avis</a></li>
+      <li><a href="#contact">Devis gratuit</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:10px">
+      <a href="tel:+33325000000" class="nav-cta">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>03 25 00 00 00</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>Disponible aujourd'hui à Troyes</span>
+      <h1>Votre plombier-chauffagiste à Troyes, <em>depuis 2008</em>.</h1>
+      <p class="lead">Dépannage, chauffe-eau, salle de bain, chauffage. Intervention rapide dans toute l'agglomération troyenne, travail soigné et prix annoncés avant les travaux.</p>
+      <div class="hero-ctas">
+        <a href="tel:+33325000000" class="btn btn-copper">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Appeler maintenant
+        </a>
+        <a href="#contact" class="btn btn-ghost">Demander un devis</a>
+      </div>
+      <div class="trust-chips">
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2E9E5B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Dépannage 7j/7</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2E9E5B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Devis gratuit</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2E9E5B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Garantie décennale</span>
+      </div>
+    </div>
+    <div class="phone-card reveal">
+      <div class="label">Urgence ou devis</div>
+      <a class="number" href="tel:+33325000000">03 25 00 00 00</a>
+      <p class="sub">Réponse directe, sans plateforme ni intermédiaire. Déplacement gratuit sur Troyes et alentours.</p>
+      <div class="hours">
+        <div><strong>Lun – Sam</strong>7h30 – 19h</div>
+        <div><strong>Urgences</strong>7j/7</div>
+        <div><strong>Devis</strong>Sous 24h</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="urgence">
+  <div class="container">
+    <strong>Fuite d'eau ? Panne de chauffe-eau ?</strong>
+    <span>Intervention en urgence sous 2h sur l'agglomération troyenne —</span>
+    <a href="tel:+33325000000">03 25 00 00 00</a>
+  </div>
+</div>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <hr class="pipe">
+      <h2>Ce que nous faisons pour vous</h2>
+      <p>Du robinet qui fuit à la salle de bain complète. Chaque intervention commence par un diagnostic clair et un prix annoncé avant de commencer.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D08A4C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg></div>
+        <h3>Dépannage &amp; fuites</h3>
+        <p>Recherche de fuite, canalisation percée, robinetterie, WC. Intervention rapide, réparation durable.</p>
+        <span class="tag">Urgence 7j/7</span>
+      </div>
+      <div class="card reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D08A4C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="3"/><path d="M12 6v4"/></svg></div>
+        <h3>Chauffe-eau &amp; ballon</h3>
+        <p>Remplacement, installation et entretien de chauffe-eau électrique, gaz ou thermodynamique.</p>
+        <span class="tag">Pose sous 48h</span>
+      </div>
+      <div class="card reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D08A4C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M4 12a8 8 0 0 1 16 0M6 12v7m12-7v7M9 19h6"/></svg></div>
+        <h3>Salle de bain</h3>
+        <p>Rénovation partielle ou complète : douche à l'italienne, baignoire, meuble vasque, faïence.</p>
+        <span class="tag">Projet clé en main</span>
+      </div>
+      <div class="card reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D08A4C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v14a3 3 0 0 0 6 0V3M8 7h6M8 11h6"/></svg></div>
+        <h3>Chauffage</h3>
+        <p>Radiateurs, plancher chauffant, désembouage, remplacement de circulateur et vannes.</p>
+        <span class="tag">Confort toute l'année</span>
+      </div>
+      <div class="card reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D08A4C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Débouchage</h3>
+        <p>Évier, douche, WC, canalisation extérieure. Matériel professionnel, sans dégâts.</p>
+        <span class="tag">Résultat immédiat</span>
+      </div>
+      <div class="card reveal">
+        <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D08A4C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.06 5.06L3 18v3h3l6.64-6.64a4 4 0 0 0 5.06-5.06l-2.85 2.85-2.12-2.12z"/></svg></div>
+        <h3>Entretien annuel</h3>
+        <p>Contrat d'entretien chauffe-eau et installation : vérification, détartrage, tranquillité.</p>
+        <span class="tag">À partir de 9€/mois</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <hr class="pipe">
+      <h2>Comment ça se passe</h2>
+      <p>Simple et sans surprise, du premier appel à la fin des travaux.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <h3>Vous appelez, on écoute</h3>
+        <p>Décrivez votre problème par téléphone ou via le formulaire. Premier diagnostic gratuit et immédiat.</p>
+      </div>
+      <div class="step reveal">
+        <h3>Devis clair sous 24h</h3>
+        <p>Prix détaillé, annoncé avant toute intervention. Pas de frais cachés, pas de mauvaise surprise sur la facture.</p>
+      </div>
+      <div class="step reveal">
+        <h3>Intervention soignée</h3>
+        <p>Travail propre, chantier protégé et nettoyé, garantie décennale. On part quand tout fonctionne.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="realisations" id="realisations" style="background:#fff;padding-top:0">
+  <div class="container">
+    <div class="section-head reveal">
+      <hr class="pipe">
+      <h2>Nos dernières réalisations</h2>
+      <p>Un aperçu de nos chantiers récents dans l'agglomération troyenne. Photos avant/après disponibles sur demande.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=900&q=80" alt="Salle de bain rénovée avec baignoire" loading="lazy">
+        <figcaption>Salle de bain complète<small>Troyes centre — 2026</small></figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=900&q=80" alt="Robinetterie moderne installée" loading="lazy">
+        <figcaption>Remplacement robinetterie<small>Sainte-Savine — 2026</small></figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?w=900&q=80" alt="Plombier en intervention sous un évier" loading="lazy">
+        <figcaption>Dépannage fuite cuisine<small>Pont-Sainte-Marie — 2026</small></figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=900&q=80" alt="Salle d'eau moderne avec douche" loading="lazy">
+        <figcaption>Douche à l'italienne<small>Saint-André-les-Vergers — 2025</small></figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900&q=80" alt="Salle de bain design avec meuble vasque" loading="lazy">
+        <figcaption>Meuble vasque &amp; faïence<small>Bréviandes — 2025</small></figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80" alt="Maison rénovée, installation sanitaire neuve" loading="lazy">
+        <figcaption>Installation complète maison neuve<small>Lavau — 2025</small></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="zone" id="zone">
+  <div class="container zone-grid">
+    <div>
+      <div class="section-head reveal" style="margin-bottom:30px">
+        <hr class="pipe">
+        <h2>Zone d'intervention</h2>
+        <p>Basés à Troyes, nous intervenons dans un rayon de 30 km dans toute l'Aube.</p>
+      </div>
+      <div class="communes reveal">
+        <span>Troyes</span><span>Sainte-Savine</span><span>La Chapelle-Saint-Luc</span><span>Saint-André-les-Vergers</span><span>Pont-Sainte-Marie</span><span>Rosières-près-Troyes</span><span>Saint-Julien-les-Villas</span><span>Bréviandes</span><span>Lavau</span><span>Barberey-Saint-Sulpice</span><span>Estissac</span><span>Bar-sur-Seine</span>
+      </div>
+      <p class="zone-note">Votre commune n'est pas dans la liste ? Appelez-nous, nous nous déplaçons souvent au-delà.</p>
+    </div>
+    <div class="radius-visual reveal" aria-hidden="true">
+      <div class="r2">
+        <div class="center">Troyes<br>&amp; agglo</div>
+      </div>
+      <span class="km">rayon 30 km</span>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="avis">
+  <div class="container">
+    <div class="section-head reveal">
+      <hr class="pipe">
+      <h2>Ils nous ont fait confiance</h2>
+      <p>La meilleure publicité, c'est un client satisfait qui nous recommande à ses voisins.</p>
+    </div>
+    <div class="cards">
+      <div class="review reveal">
+        <div class="stars" aria-label="5 étoiles">★★★★★</div>
+        <p>« Chauffe-eau en panne un samedi matin, remplacé le lundi. Prix annoncé respecté à l'euro près. Je recommande. »</p>
+        <div class="who"><div class="avatar">MC</div><div><strong>Martine C.</strong><small>Sainte-Savine</small></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars" aria-label="5 étoiles">★★★★★</div>
+        <p>« Rénovation complète de notre salle de bain. Chantier propre, délais tenus, résultat superbe. Un vrai professionnel. »</p>
+        <div class="who"><div class="avatar">JP</div><div><strong>Jérôme P.</strong><small>Troyes</small></div></div>
+      </div>
+      <div class="review reveal">
+        <div class="stars" aria-label="5 étoiles">★★★★★</div>
+        <p>« Fuite sous l'évier réparée dans l'heure. Ponctuel, efficace, tarif honnête. C'est devenu notre plombier attitré. »</p>
+        <div class="who"><div class="avatar">SL</div><div><strong>Sophie L.</strong><small>Pont-Sainte-Marie</small></div></div>
+      </div>
+    </div>
+    <div style="text-align:center">
+      <span class="gbadge reveal">Note Google : <b>4,9/5</b> · 47 avis</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <hr class="pipe">
+      <h2>Devis gratuit sous 24h</h2>
+      <p>Décrivez votre projet ou votre panne, nous revenons vers vous rapidement avec un prix clair. Sans engagement.</p>
+      <div class="info-lines">
+        <div>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#B4642D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <a href="tel:+33325000000">03 25 00 00 00</a>
+        </div>
+        <div>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#B4642D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          <a href="mailto:contact@plomberie-dubois.fr">contact@plomberie-dubois.fr</a>
+        </div>
+        <div>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#B4642D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Troyes et agglomération — Aube (10)</span>
+        </div>
+      </div>
+    </div>
+    <form class="reveal" action="#" method="POST" onsubmit="event.preventDefault();this.innerHTML='<p style=\'text-align:center;padding:40px 10px;font-weight:600\'>✓ Message envoyé. Nous vous rappelons sous 24h.</p>'">
+      <div class="form-row">
+        <div class="field">
+          <label for="nom">Votre nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Jean Martin" required>
+        </div>
+        <div class="field">
+          <label for="tel">Téléphone</label>
+          <input type="tel" id="tel" name="tel" placeholder="06 00 00 00 00" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="type">Type de demande</label>
+        <select id="type" name="type">
+          <option>Dépannage urgent</option>
+          <option>Chauffe-eau</option>
+          <option>Salle de bain</option>
+          <option>Chauffage</option>
+          <option>Débouchage</option>
+          <option>Autre</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="msg">Décrivez votre besoin</label>
+        <textarea id="msg" name="message" placeholder="Ex. : fuite sous l'évier de la cuisine, visible depuis hier…"></textarea>
+      </div>
+      <button type="submit" class="btn btn-copper">Recevoir mon devis gratuit</button>
+      <p class="note">Réponse sous 24h ouvrées. Vos données ne sont jamais partagées.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a href="#" class="brand"><span class="brand-mark">D</span>Plomberie Dubois</a>
+        <p style="max-width:280px;margin-top:10px">Plombier-chauffagiste artisan à Troyes depuis 2008. Dépannage, installation, rénovation.</p>
+      </div>
+      <div>
+        <p style="font-weight:600;color:#fff;margin-bottom:10px">Navigation</p>
+        <p><a href="#services">Services</a></p>
+        <p><a href="#zone">Zone d'intervention</a></p>
+        <p><a href="#avis">Avis clients</a></p>
+        <p><a href="#contact">Devis gratuit</a></p>
+      </div>
+      <div>
+        <p style="font-weight:600;color:#fff;margin-bottom:10px">Contact</p>
+        <p><a href="tel:+33325000000">03 25 00 00 00</a></p>
+        <p><a href="mailto:contact@plomberie-dubois.fr">contact@plomberie-dubois.fr</a></p>
+        <p>Lun–Sam · 7h30–19h · Urgences 7j/7</p>
+      </div>
+    </div>
+    <div class="foot-legal">
+      <span>© 2026 Plomberie Dubois — SIRET 000 000 000 00000 — Garantie décennale AXA</span>
+      <span>Site réalisé par <a href="#" style="color:#D08A4C">Devanture</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// menu mobile
+const burger=document.getElementById('burger'),links=document.getElementById('navLinks');
+burger.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
