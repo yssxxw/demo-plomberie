@@ -96,7 +96,8 @@ h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.8rem,3.2vw,
 .pastille.urgent{background:rgba(232,100,30,.14);color:var(--orange)}
 .pastille.prevu{background:var(--bleu-pale);color:var(--bleu)}
 .inter-list{list-style:none;display:flex;flex-direction:column;gap:2px}
-.inter-list li{background:var(--blanc);border:1px solid var(--ligne);padding:16px 18px;font-size:.95rem}
+.inter-list li{background:var(--blanc);border:1px solid var(--ligne);padding:16px 18px;font-size:.95rem;transition:transform .2s ease,box-shadow .2s ease}
+.inter-list li:hover{transform:translateX(5px);box-shadow:-5px 0 0 var(--orange)}
 .inter-list li b{font-weight:600}
 .inter-list li span{display:block;color:var(--gris);font-size:.86rem;margin-top:2px}
 .inter-list li:first-child{border-radius:8px 8px 0 0}
